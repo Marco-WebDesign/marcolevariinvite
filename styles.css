@@ -1,0 +1,56 @@
+.container {
+   width: 741px;
+    height: 839px;
+    background-color: beige;
+    margin: auto;
+    overflow: hidden;
+    position: relative;
+    top: 75px;
+}
+.pic{
+    object-fit: cover;
+}
+.firstdiv{
+    width: auto;
+    text-align: center;
+}
+.seconddiv{
+    width: auto;
+    text-align: center;
+}
+.thirddiv{
+    width: auto;
+    text-align: center;
+}
+.host{
+    width: auto;
+    text-align: center;
+}
+.para{
+    width: 324px;
+    text-align: center;
+    position: relative;
+    top: 0px;
+    left: 218px;
+    
+}
+.rsvp{
+    text-align: center;
+    background-color: #04a7ff;
+    width: 324px;
+    height: 50px;
+    position: absolute;
+    left: 218px;
+}
+.pagetwo{
+    text-align: center;
+    top: 292px;
+    left: 276px;
+    position: absolute;
+}
+.pagetwodiv{
+    position: absolute;
+    text-align: center;
+    top: 383px;
+    left: 277px;
+}
